@@ -3,37 +3,37 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint"
+    "serve": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "lint": "eslint src"
   },
   "dependencies": {
-    "axios": "^0.25.0",
-    "core-js": "^3.6.5",
+    "axios": "^1.22.0",
+    "core-js": "^3.51.0",
     "dayjs": "^1.10.7",
     "element-ui": "^2.15.6",
-    "lodash": "^4.17.21",
-    "vue": "^2.6.11",
-    "vue-axios": "^3.4.0",
-    "vue-router": "^3.2.0",
-    "vuex": "^3.4.0"
+    "lodash": "^4.18.1",
+    "vue": "3.5.47",
+    "vue-axios": "^3.6.0",
+    "vue-router": "^3.6.5",
+    "vuex": "^3.6.2",
+    "@vue/compat": "3.5.47"
   },
   "devDependencies": {
-    "@babel/plugin-syntax-dynamic-import": "^7.8.3",
-    "@vue/cli-plugin-babel": "~4.5.0",
-    "@vue/cli-plugin-eslint": "~4.5.0",
-    "@vue/cli-plugin-router": "~4.5.0",
-    "@vue/cli-plugin-vuex": "~4.5.0",
-    "@vue/cli-service": "~4.5.0",
-    "@vue/eslint-config-prettier": "^6.0.0",
-    "babel-eslint": "^10.1.0",
-    "eslint": "^6.7.2",
-    "eslint-plugin-prettier": "^3.3.1",
-    "eslint-plugin-vue": "^6.2.2",
-    "prettier": "^2.2.1",
-    "sass": "^1.26.5",
-    "sass-loader": "^8.0.2",
-    "vue-template-compiler": "^2.6.11"
+    "@vue/compiler-sfc": "3.5.47",
+    "css-loader": "^7.1.4",
+    "html-webpack-plugin": "^5.6.6",
+    "style-loader": "^4.0.0",
+    "vue-loader": "^17.4.2",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.0.0",
+    "webpack-dev-server": "^5.2.3",
+    "copy-webpack-plugin": "^14.0.0",
+    "sass": "^1.99.0",
+    "sass-loader": "^16.0.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "vue-eslint-parser": "^10.4.0"
   },
   "eslintConfig": {
     "root": true,
@@ -54,5 +54,6 @@
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "packageManager": "pnpm@12.25.1"
 }
