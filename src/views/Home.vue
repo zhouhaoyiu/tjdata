@@ -217,7 +217,7 @@
 // import bopic from "../assets/bopic.jpg";
 import dayjs from "dayjs";
 export default {
-  name: "Home",
+  name: "HomeView",
   data() {
     return {
       dialogTitle: "",

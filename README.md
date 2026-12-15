@@ -23,17 +23,17 @@ tjdata是一个用于提供数据查询的简单的网站。
 ## 安装依赖
 
 ``` javascript
-yarn
+pnpm install --frozen-lockfile
 ```
 
 ## 运行项目
 
 ``` javascript
-yarn serve
+pnpm serve
 ```
 
 ## 编译项目
 
 ``` javascript
-yarn build
+pnpm build
 ```
